@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-space-purple: hsl(260, 80%, 60%);
+  --color-space-cyan: hsl(190, 80%, 60%);
+  --color-space-blue: hsl(210, 80%, 55%);
+  --color-background: #000000;
+  --color-foreground: #ffffff;
+}
+
+@layer utilities {
+  .bg-nebula {
+    background: radial-gradient(circle at 50% 50%, rgba(26, 11, 46, 0.8) 0%, rgba(0, 0, 0, 1) 100%);
+  }
+}
+
+:root {
+  --background: #000000;
+  --foreground: #ffffff;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+}
+
+/* Starfield Animation Keyframes */
+@keyframes twinkling {
+  0% { opacity: 0.2; }
+  50% { opacity: 1; }
+  100% { opacity: 0.2; }
+}
+
+.animate-twinkle {
+  animation: twinkling 3s infinite ease-in-out;
+}

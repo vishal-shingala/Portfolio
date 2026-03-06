@@ -1,0 +1,18 @@
+1. Changes at Top
+ Name - Vishal Shingala
+ Passion -  Full stack developer
+
+2. Add link 
+add link in View projects buttons
+add link in Contact Me button
+
+3. Add Yellowish Sunlight from right side
+adjust the direction of sunlight while scrolling and also Changes intensity
+
+4. Change whole projects Showcase section
+add logo on project if not then add according to you
+keep name of project
+keep live demo link
+when click on project --> show technology used in project, give Description of project, show problem while creating project and at last show githubn link
+ 
+5. remove commang promt desing 
